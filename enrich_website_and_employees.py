@@ -1,3 +1,4 @@
+# Created by YOGESHWARAN TL
 """
 ================================================================================
 DUCKDUCKGO SEARCH AUTOMATION - COMPANY WEBSITE & NUMBER OF EMPLOYEES
@@ -71,8 +72,9 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
+from banner import print_banner
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 
 # Logging configuration
 logging.basicConfig(
@@ -724,6 +726,7 @@ def parse_arguments() -> argparse.Namespace:
 
 if __name__ == "__main__":
     args = parse_arguments()
+    print_banner()
     excel_path = os.path.abspath(args.file)
 
     if not os.path.exists(excel_path):

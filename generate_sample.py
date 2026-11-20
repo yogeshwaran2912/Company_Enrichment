@@ -1,3 +1,4 @@
+# Created by YOGESHWARAN TL
 """
 Helper script to generate a sample Excel spreadsheet ('companies_sample.xlsx')
 for testing the company enrichment automation script.

@@ -1,3 +1,4 @@
+# Created by YOGESHWARAN TL
 """
 ================================================================================
 SHORTEN EXISTING CORE BUSINESS IN EXCEL
@@ -11,6 +12,7 @@ import os
 import sys
 import openpyxl
 from core_business_extractor import extract_short_core_business
+from banner import print_banner
 
 DEFAULT_FILES = [
     r"C:\Users\ADV PRO\Desktop\company_enrichmentchennai companys.xlsx",
@@ -74,6 +76,7 @@ def shorten_excel(file_path: str):
 
 
 if __name__ == "__main__":
+    print_banner()
     target = sys.argv[1] if len(sys.argv) > 1 else None
     if target:
         shorten_excel(target)
